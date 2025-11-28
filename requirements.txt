@@ -1,3 +1,9 @@
 httpx
 python-dotenv
-cohere   
+cohere
+langchain
+langchain-cohere
+langgraph
+fastapi
+uvicorn
+pydantic
